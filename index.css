@@ -1,0 +1,54 @@
+html, body {
+    margin: 0;
+    padding: 0.4em;
+}
+
+.section1 {
+    
+    display: grid;
+    grid-template-columns: 6em minmax(150px, 1fr) 10em;
+    grid-template-areas: 
+        'inp sel btn'
+    ;
+    gap: 1em;
+}
+
+input {
+    grid-area: inp;
+    width: 100%;
+    height: 40px;
+    
+}
+
+select {
+    grid-area: sel;
+    width: 100%;
+}
+
+button {
+    grid-area: btn;
+    width: 100%;
+    background-color: white;
+    cursor: pointer;
+}
+
+input, button, select {
+    border: 1px solid rgba(211, 211, 211, 1);
+    border-radius: 3px;
+}
+
+.colorContainer {
+    display: flex;
+    padding-top: 1em;
+}
+
+.imgbox {
+    width: 100%;
+    height: 100vh;
+    min-width: 88px;
+}
+
+p {
+    text-align: center;
+    font-size: 0.8rem;
+}
